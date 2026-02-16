@@ -9,7 +9,7 @@ The same formalisms and notation is used as in _Theoretische Informatik_ by J. H
 
 ## Examples
 
-Define a TM with $L(\texttt{tm}) = \{w \in \{0, 1\}^* \colon |w|_0 = 0\}$.
+Define a TM with $`L(\texttt{tm}) = \{w \in \{0, 1\}^* \colon |w|_0 = 0\}`$.
 
 ```prolog
 % states Q
@@ -33,8 +33,8 @@ d(p0, 0, p2, 0, n).
 d(p0, b, p1, b, n).
 
 i(p0).              % inital state q_0
-a(p0).              % accepting state q_accept
-r(p0).              % rejecting state q_reject
+a(p1).              % accepting state q_accept
+r(p2).              % rejecting state q_reject
 
 % Turing machine
 tm(q, s, g, d, i, a, r).
